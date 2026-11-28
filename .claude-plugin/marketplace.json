@@ -1,0 +1,8 @@
+{
+  "name": "review-marketplace",
+  "owner": { "name": "review" },
+  "plugins": [
+    { "name": "review-tools", "source": "./plugins/review-tools", "description": "Review tools plugin" },
+    { "name": "external-skills", "source": { "source": "github", "repo": "anthropics/skills" }, "description": "Skills in another repository" }
+  ]
+}
